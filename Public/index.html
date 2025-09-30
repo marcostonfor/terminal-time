@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario para llenar la documentacion</title>
+    <style>
+        h1 {
+            text-align: center;
+        }
+
+        button {
+            margin: 1rem auto;
+        }
+
+        #controlContainer {
+            width: 100%;
+            height: auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-evenly;
+            flex-direction: row-reverse;
+            gap: 5rem;
+        }
+
+        #controlContainer #controlPreview {
+            background-color: black;
+            color: aliceblue;
+            padding: 1rem 2rem;
+            width: 38%;
+            height: 32vh;
+            overflow: scroll;
+        }
+
+        #controlContainer #formsContainer {
+            width: 40%;
+            padding: 2rem 1rem;
+        }
+
+        #formsContainer #nombre {
+            width: fit-content;
+            margin: 1rem auto;
+        }
+
+        #controlContainer #formsContainer #nombre label[for="comando"] {
+            display: block;
+        }
+
+        #controlContainer #formsContainer #descripcion #containerDescription {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        #controlContainer #formsContainer #descripcion label[for="explicacion"] {
+            display: block;
+            margin: 0.5rem auto;
+        }
+
+        #controlContainer #formsContainer #descripcion #categoria {
+            position: relative;
+            width: 100%;
+        }
+
+        #controlContainer #formsContainer #descripcion #categoria label {
+            display: block;
+            margin: 0.5rem auto;
+        }
+
+        #controlContainer #formsContainer #descripcion #categoria input {
+            position: absolute;
+            top: auto;
+            right: 0.2rem;
+        }
+
+        #controlContainer #formsContainer #descripcion #categoria button {
+            display: block;
+            width: 100%;
+        }
+
+        #controlContainer #formsContainer #conEjemplo {
+            display: flex;
+            align-items: center;
+            justify-content: space-evenly;
+        }
+
+        #controlContainer #formsContainer #conEjemplo form {
+            width: fit-content;
+        }
+
+        #controlContainer #formsContainer #conEjemplo label {
+            display: block;
+        }
+
+        #guardarDatos {
+            width: 100%;
+            margin: auto auto;
+        }
+        /**/
+        pre  {
+            width: fit-content;
+            padding: 0.2rem;
+            font-size: 20pt;
+            border-radius: 0.3vw;
+            background-color: rgb(138, 138, 138);
+        }
+
+        .codeBlock {
+            width: 65%;
+            height: auto;
+            margin: 1rem auto;
+            background-color: rgb(138, 138, 138);
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Hola mundo!¡ Soy marcos. <hr> <a href="./home.html" target="_blank">Guía:</a> <br><a target="_blank" href="https://icons8.com/icon/nQdrcS0D41np/console">Consola</a> icono de <a target="_blank" href="https://icons8.com">Icons8</a></h1>
+    <div id="controlContainer">
+        <div id="controlPreview">
+            <h2 id="nombreComando"></h2>
+            <section id="descriptionView"></section>
+            <section id="flagsView"></section>
+            <section id="examplesView"></section>
+        </div>
+        <div id="formsContainer">
+            <form action="" method="get" id="nombre">
+                <fieldset>
+                    <label for="comando">Nombre de la orden:
+                        <input type="text" name="comando" id="comando">
+                    </label>
+                    <button type="submit">Nombrar</button>
+                </fieldset>
+            </form>
+            <form action="" method="get" id="descripcion">
+                <fieldset id="containerDescription">
+                    <fieldset>
+                        <label for="uso">Uso que se le da:
+                            <input type="text" name="uso" id="uso">
+                        </label>
+                        <label for="explicacion">Como se usa <br>
+                            <textarea name="explicacion" id="explicacion" cols="30" rows="3"></textarea>
+                        </label>
+                    </fieldset>
+                    <fieldset id="categoria">
+                        <label for="tipo">Tipo:
+                            <input type="text" name="tipo" id="tipo">
+                        </label>
+                        <label for="familia">Familia:
+                            <input type="text" name="familia" id="familia">
+                        </label>
+                        <label for="ubicacion">Ubicacíon:
+                            <input type="text" name="ubicacion" id="ubicacion">
+                        </label>
+                        <label for="man">Página de manual:
+                            <input type="text" name="man" id="man">
+                        </label>
+                        <button type="submit">Insertar datos</button>
+                    </fieldset>
+                </fieldset>
+            </form>
+            <fieldset id="conEjemplo">
+                <form action="" method="get" id="opciones">
+                    <fieldset>
+                        <label for="flag">Opcíones de la orden:
+                            <input type="text" name="flag" id="flag">
+                        </label>
+                        <label for="dataFlag">Que es y para que:
+                            <input type="text" name="dataFlag" id="dataFlag">
+                        </label>
+                        <button type="submit">Insertar opcíon</button>
+                    </fieldset>
+                </form>
+                <form action="" method="get" id="ejemplos">
+                    <fieldset>
+                        <label for="simple">Ejemplo simple: <br>
+                            <textarea name="simple" id="simple" cols="30" rows="3"></textarea>
+                        </label>
+                        <fieldset>
+                            <label for="conFlag" id="selectBandera"></label>
+                            <label for="conFlag">Ejemplo con bandera: <br>
+                                <textarea name="conFlag" id="conFlag" cols="30" rows="5"></textarea>
+                            </label>
+                        </fieldset>
+                        <button type="submit">Insertar ejemplo</button>
+                    </fieldset>
+                </form>
+            </fieldset>
+            <button id="guardarDatos">Guardar datos</button>
+        </div>
+    </div>
+    <script type="module" src="./js/index.js"></script>
+
+</body>
+
+</html>

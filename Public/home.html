@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terminal-Time</title>
+    <link rel="shortcut icon" href="./img/icons8-consola-arcade-favicons/web/icons8-consola-arcade-96.png" type="image/x-icon">
+    <style>
+        .container {
+            position: relative;
+            display: flex;
+            align-items: first baseline;
+            justify-content: space-evenly;
+            gap: 10rem;
+        }    
+        #navegacion {
+            width: 35%;
+            height: 120vh;
+            margin: auto auto;
+            border: 0.1vw solid black;
+        }
+        #mastBody {
+            width: 100%;
+            height: 120vh;
+            margin: auto auto;
+        } 
+    </style>
+</head>
+<body>
+    <div class="container">
+        <aside id="navegacion"></aside>
+        <div id="mastBody">
+            <header>
+                <h1>Hola mundo!¡ Soy marcos. <hr> Y esto es: <cite>Terminal-Time <img src="./img/icons8-consola-arcade/icons8-consola-100.png" alt=""></cite></h1>
+            </header>
+            <main id="contentBody">
+                <div id="previewCommand"></div>
+            </main>
+            <footer>
+                <cite>&clubs;@marcos tonfor!¡</cite>
+            </footer>
+        </div>
+    </div>
+    <script src="./js/view/renderComand.js"></script>
+</body>
+</html>

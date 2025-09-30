@@ -1,0 +1,29 @@
+{
+    "comando": {
+        "nombre": "ls",
+        "descripcion": {
+            "uso": "Sirve paar listar archivos y carpetas.",
+            "explicacion": "El comando ls (de 'list') se utiliza para listar archivos y directorios dentro de un sistema de archivos. Es una herramienta fundamental para navegar y explorar el contenido de cualquier carpeta desde la terminal.",
+            "categoria": {
+                "tipo": "Comando de sistema",
+                "familia": "GNU Core Utilities",
+                "ubicacion": "Disponible en cualquier shell Unix/Linux (bash, zsh, etc.)",
+                "man": "man ls"
+            }
+        },
+        "opciones": {
+            "l": "Muestra detalles en formato de lista larga (permisos, propietario, tamaño, fecha)",
+            "a": "Incluye archivos ocultos (los que comienzan con .)",
+            "h": "Muestra tamaños en formato legible (ej. KB, MB) cuando se usa con -l", 
+            "R": "Lista directorios de forma recursiva",
+            "t": "Ordena por fecha de modificación",
+            "S": "Ordena por tamaño de archivo"
+        },
+        "ejemplos": {
+            "simple": "ls",
+            "compuesto": {
+                "ejemplo": "uno por cada flag"
+            }
+        }
+    }
+}
